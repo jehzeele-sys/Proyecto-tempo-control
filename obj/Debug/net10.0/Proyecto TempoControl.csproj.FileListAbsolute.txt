@@ -1,0 +1,14 @@
+C:\Users\PC\OneDrive\Documentos\Proyecto TempoControl\bin\Debug\net10.0\Proyecto TempoControl.exe
+C:\Users\PC\OneDrive\Documentos\Proyecto TempoControl\bin\Debug\net10.0\Proyecto TempoControl.deps.json
+C:\Users\PC\OneDrive\Documentos\Proyecto TempoControl\bin\Debug\net10.0\Proyecto TempoControl.runtimeconfig.json
+C:\Users\PC\OneDrive\Documentos\Proyecto TempoControl\bin\Debug\net10.0\Proyecto TempoControl.dll
+C:\Users\PC\OneDrive\Documentos\Proyecto TempoControl\bin\Debug\net10.0\Proyecto TempoControl.pdb
+C:\Users\PC\OneDrive\Documentos\Proyecto TempoControl\obj\Debug\net10.0\Proyecto TempoControl.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\OneDrive\Documentos\Proyecto TempoControl\obj\Debug\net10.0\Proyecto TempoControl.AssemblyInfoInputs.cache
+C:\Users\PC\OneDrive\Documentos\Proyecto TempoControl\obj\Debug\net10.0\Proyecto TempoControl.AssemblyInfo.cs
+C:\Users\PC\OneDrive\Documentos\Proyecto TempoControl\obj\Debug\net10.0\Proyecto TempoControl.csproj.CoreCompileInputs.cache
+C:\Users\PC\OneDrive\Documentos\Proyecto TempoControl\obj\Debug\net10.0\Proyecto TempoControl.dll
+C:\Users\PC\OneDrive\Documentos\Proyecto TempoControl\obj\Debug\net10.0\refint\Proyecto TempoControl.dll
+C:\Users\PC\OneDrive\Documentos\Proyecto TempoControl\obj\Debug\net10.0\Proyecto TempoControl.pdb
+C:\Users\PC\OneDrive\Documentos\Proyecto TempoControl\obj\Debug\net10.0\Proyecto TempoControl.genruntimeconfig.cache
+C:\Users\PC\OneDrive\Documentos\Proyecto TempoControl\obj\Debug\net10.0\ref\Proyecto TempoControl.dll
